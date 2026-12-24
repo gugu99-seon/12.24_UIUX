@@ -476,7 +476,7 @@ function render(view) {
         pendingMotion = "side";
         history.replaceState(null, "", "#onboarding-1");
         showCurrentView();
-      }, 6000);
+      }, 3000);
     }
   } else {
     const screens = {
