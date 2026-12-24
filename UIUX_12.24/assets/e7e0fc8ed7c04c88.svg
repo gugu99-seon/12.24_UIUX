@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="17" height="17" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="bookmark">
+<mask id="mask0_0_7" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="17" height="17">
+<rect id="Bounding box" width="17" height="17" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask0_0_7)">
+<path id="bookmark_2" d="M8.50095 11.9851L5.85284 13.124C5.4714 13.2883 5.10909 13.2567 4.7659 13.0292C4.4226 12.8018 4.25095 12.4843 4.25095 12.0765V3.97565C4.25095 3.64958 4.36015 3.37734 4.57855 3.15894C4.79695 2.94054 5.06919 2.83134 5.39526 2.83134H11.6066C11.9327 2.83134 12.2049 2.94054 12.4233 3.15894C12.6417 3.37734 12.7509 3.64958 12.7509 3.97565V12.0765C12.7509 12.4843 12.5793 12.8018 12.236 13.0292C11.8928 13.2567 11.5305 13.2883 11.1491 13.124L8.50095 11.9851Z" fill="#3F604D"/>
+</g>
+</g>
+</svg>
